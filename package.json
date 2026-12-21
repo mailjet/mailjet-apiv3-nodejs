@@ -106,7 +106,7 @@
     "husky": "^9.1.7",
     "mocha": "^11.1.0",
     "nock": "^14.0.15",
-    "qs": "^6.5.0",
+    "qs": "^6.16.1",
     "standard-version": "^9.5.0",
     "terser-webpack-plugin": "^5.3.1",
     "ts-loader": "^9.6.2",
